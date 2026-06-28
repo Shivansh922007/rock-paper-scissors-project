@@ -1,0 +1,17 @@
+import random 
+choices=["rock" ," paper", "scissors"]
+computer = random.choices(choices)
+user=input("Enter rock , paper or scissors:").lower()
+print("computer chose:",computer)
+if user==computer :
+    print("it is tie!")
+elif user=="rock" and computer== "scissors":
+    print(" you win")
+elif user=="paper" and computer== "rock":
+    print("you win")
+elif user=="scissors" and computer=="paper":
+    print("you  win")
+elif user in choices :
+    print("computer win")
+else :
+    print("invalid input!")
